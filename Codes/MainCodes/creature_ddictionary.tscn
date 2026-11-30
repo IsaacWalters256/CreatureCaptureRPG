@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://q0umj68mleuk"]
+
+[ext_resource type="Script" uid="uid://b78vn8pc3cpfb" path="res://Codes/MainCodes/creature_ddictionary.gd" id="1_0ijdh"]
+
+[node name="CreatureDictionary" type="Node"]
+script = ExtResource("1_0ijdh")

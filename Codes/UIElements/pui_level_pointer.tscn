@@ -1,0 +1,80 @@
+[gd_scene load_steps=6 format=3 uid="uid://cn3t7u03o7nn7"]
+
+[ext_resource type="Texture2D" uid="uid://bqy8jiftfi8qn" path="res://Sprites/UIElements/BUICreatureInfo.png" id="1_4rint"]
+[ext_resource type="Texture2D" uid="uid://byuhv0vt44fdy" path="res://Sprites/UIElements/BUICreatureInfoPointer.png" id="2_7r6wj"]
+[ext_resource type="Texture2D" uid="uid://crgplen2mjna" path="res://Sprites/UIElements/Buttons/ButtonsA.png" id="3_qfemo"]
+[ext_resource type="Texture2D" uid="uid://dmd7v86fn56vd" path="res://Sprites/UIElements/Buttons/ButtonsB.png" id="4_hsa7m"]
+[ext_resource type="Texture2D" uid="uid://b82611syoapjx" path="res://Sprites/UIElements/Buttons/ButtonsX.png" id="5_6cce1"]
+
+[node name="PUILevelPointer" type="Node2D"]
+
+[node name="BoxSprite" type="Sprite2D" parent="."]
+scale = Vector2(2, 2)
+texture = ExtResource("1_4rint")
+
+[node name="PointSprite" type="Sprite2D" parent="."]
+position = Vector2(-384, 24)
+rotation = 4.71239
+scale = Vector2(2, 2)
+texture = ExtResource("2_7r6wj")
+centered = false
+
+[node name="MoveForward" type="Node2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="MoveForward"]
+position = Vector2(-346, 74)
+scale = Vector2(3, 3)
+texture = ExtResource("3_qfemo")
+
+[node name="Label" type="Label" parent="MoveForward"]
+offset_left = -328.0
+offset_top = 62.0
+offset_right = -259.0
+offset_bottom = 88.0
+text = "Move Up"
+
+[node name="MoveBack" type="Node2D" parent="."]
+position = Vector2(113, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="MoveBack"]
+position = Vector2(-346, 74)
+scale = Vector2(3, 3)
+texture = ExtResource("4_hsa7m")
+
+[node name="Label" type="Label" parent="MoveBack"]
+offset_left = -328.0
+offset_top = 62.0
+offset_right = -259.0
+offset_bottom = 88.0
+text = "Move Down"
+
+[node name="LevelUp" type="Node2D" parent="."]
+position = Vector2(250, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="LevelUp"]
+position = Vector2(-346, 74)
+scale = Vector2(3, 3)
+texture = ExtResource("5_6cce1")
+
+[node name="Label" type="Label" parent="LevelUp"]
+offset_left = -328.0
+offset_top = 62.0
+offset_right = -259.0
+offset_bottom = 88.0
+text = "Choose Level Up"
+
+[node name="Node2D" type="Node2D" parent="."]
+position = Vector2(-353, 103)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Node2D"]
+offset_right = 680.0
+offset_bottom = 152.0
+
+[node name="Label" type="Label" parent="."]
+offset_left = -350.0
+offset_top = -44.0
+offset_right = 112.0
+offset_bottom = -18.0
+text = "I know this UI sucks, I hate working on this part of the game sorry
+I just cant work on this more right now because it sucks i hate this whole ui
+Why is ui so bad to work on and why cant it be a fun part of the game too"

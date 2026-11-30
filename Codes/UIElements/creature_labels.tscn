@@ -1,0 +1,100 @@
+[gd_scene load_steps=4 format=3 uid="uid://bx6alp3osrnet"]
+
+[ext_resource type="Script" uid="uid://be55q3j8vtgw8" path="res://Codes/UIElements/creature_labels.gd" id="1_k1sf7"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bj2yv"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="Theme" id="Theme_pufdn"]
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_bj2yv")
+
+[node name="CreatureLabels" type="Node2D"]
+scale = Vector2(0.25, 0.25)
+script = ExtResource("1_k1sf7")
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -26.0
+offset_right = 26.0
+offset_bottom = 40.0
+grow_horizontal = 2
+theme = SubResource("Theme_pufdn")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer"]
+layout_mode = 2
+theme_override_constants/separation = -8
+
+[node name="TypeLabel" type="Label" parent="PanelContainer/VBoxContainer"]
+layout_mode = 2
+text = "Generi"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NameLabel" type="Label" parent="PanelContainer/VBoxContainer"]
+layout_mode = 2
+text = "Generi"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HPLabel" type="Label" parent="PanelContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.164706, 0.623529, 0, 1)
+text = "0/0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BaseStats" type="HBoxContainer" parent="PanelContainer/VBoxContainer"]
+layout_mode = 2
+alignment = 1
+
+[node name="AttackLabel" type="Label" parent="PanelContainer/VBoxContainer/BaseStats"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.768627, 0.588235, 0.054902, 1)
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DefenceLabel" type="Label" parent="PanelContainer/VBoxContainer/BaseStats"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.360784, 0.666667, 1)
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DamageStats" type="HBoxContainer" parent="PanelContainer/VBoxContainer"]
+layout_mode = 2
+alignment = 1
+
+[node name="BleedLabel" type="Label" parent="PanelContainer/VBoxContainer/DamageStats"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.552941, 0, 0.207843, 1)
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PoisonLabel" type="Label" parent="PanelContainer/VBoxContainer/DamageStats"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.882353, 0, 1)
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TurnStats" type="HBoxContainer" parent="PanelContainer/VBoxContainer"]
+layout_mode = 2
+alignment = 1
+
+[node name="FireLabel" type="Label" parent="PanelContainer/VBoxContainer/TurnStats"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.87451, 0.356863, 0, 1)
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CurseLabel" type="Label" parent="PanelContainer/VBoxContainer/TurnStats"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.737255, 0, 0.717647, 1)
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1

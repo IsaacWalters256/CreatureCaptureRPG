@@ -1,0 +1,81 @@
+[gd_scene load_steps=8 format=3 uid="uid://db1slaqjtnyha"]
+
+[ext_resource type="Script" uid="uid://btarg5nvolr4u" path="res://Codes/UIElements/battle_ui.gd" id="1_ha8ac"]
+[ext_resource type="Texture2D" uid="uid://bqy8jiftfi8qn" path="res://Sprites/UIElements/BUICreatureInfo.png" id="1_wa4hs"]
+[ext_resource type="Texture2D" uid="uid://byuhv0vt44fdy" path="res://Sprites/UIElements/BUICreatureInfoPointer.png" id="2_16hov"]
+[ext_resource type="Theme" uid="uid://holuxt4j53i0" path="res://Codes/UIElements/Themes/BattleUIMainText.tres" id="3_k14ab"]
+[ext_resource type="PackedScene" uid="uid://c4gvhce3adqpg" path="res://Codes/UIElements/bui_option_sect.tscn" id="4_n7v5n"]
+[ext_resource type="PackedScene" uid="uid://cm3p8oq3tmudk" path="res://Codes/MainCodes/move_dictionary.tscn" id="5_yef7v"]
+
+[sub_resource type="Theme" id="Theme_gh000"]
+HBoxContainer/constants/separation = 6
+
+[node name="BattleUI" type="Node2D"]
+position = Vector2(0, -180)
+script = ExtResource("1_ha8ac")
+
+[node name="BoxSprite" type="Sprite2D" parent="."]
+position = Vector2(552, 251)
+scale = Vector2(2, 2)
+texture = ExtResource("1_wa4hs")
+
+[node name="PointerSprite" type="Sprite2D" parent="."]
+position = Vector2(250, 316)
+rotation = 3.14159
+scale = Vector2(2, 2)
+texture = ExtResource("2_16hov")
+
+[node name="TopLeftText" type="Label" parent="."]
+offset_left = 190.0
+offset_top = 195.0
+offset_right = 696.0
+offset_bottom = 215.0
+theme = ExtResource("3_k14ab")
+text = "hello"
+
+[node name="TopRightText" type="Label" parent="."]
+offset_left = 409.0
+offset_top = 195.0
+offset_right = 915.0
+offset_bottom = 215.0
+theme = ExtResource("3_k14ab")
+text = "hello"
+horizontal_alignment = 2
+
+[node name="BUIOptions" type="HBoxContainer" parent="."]
+offset_left = 187.0
+offset_top = 212.0
+offset_right = 916.0
+offset_bottom = 307.0
+theme = SubResource("Theme_gh000")
+
+[node name="BUIOptionSect1" parent="BUIOptions" instance=ExtResource("4_n7v5n")]
+visible = false
+layout_mode = 2
+
+[node name="BUIOptionSect2" parent="BUIOptions" instance=ExtResource("4_n7v5n")]
+visible = false
+layout_mode = 2
+
+[node name="BUIOptionSect3" parent="BUIOptions" instance=ExtResource("4_n7v5n")]
+visible = false
+layout_mode = 2
+
+[node name="BUIOptionSect4" parent="BUIOptions" instance=ExtResource("4_n7v5n")]
+visible = false
+layout_mode = 2
+
+[node name="BUIOptionSect5" parent="BUIOptions" instance=ExtResource("4_n7v5n")]
+visible = false
+layout_mode = 2
+
+[node name="BodyLabel" type="Label" parent="."]
+offset_left = 757.0
+offset_top = 212.0
+offset_right = 918.0
+offset_bottom = 307.0
+size_flags_vertical = 1
+theme = ExtResource("3_k14ab")
+autowrap_mode = 3
+
+[node name="MoveDictionary" parent="." instance=ExtResource("5_yef7v")]

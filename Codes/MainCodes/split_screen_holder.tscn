@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://c8ytrsjax1c60"]
+
+[ext_resource type="Script" uid="uid://doaerfjdvjh0r" path="res://Codes/MainCodes/split_screen_holder.gd" id="1_npa37"]
+
+[node name="SplitScreenHolder" type="Node2D"]
+script = ExtResource("1_npa37")

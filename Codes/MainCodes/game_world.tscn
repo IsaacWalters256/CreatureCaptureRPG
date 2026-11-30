@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://lway4gluyick"]
+
+[ext_resource type="PackedScene" uid="uid://chfx4xksxfry0" path="res://Codes/MapTiles/mt_town_2.tscn" id="1_2e284"]
+
+[node name="GameWorld" type="Node2D"]
+
+[node name="MTTown1" parent="." instance=ExtResource("1_2e284")]

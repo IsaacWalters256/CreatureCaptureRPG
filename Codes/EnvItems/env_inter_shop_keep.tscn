@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cinlou0fmqi6k"]
+
+[ext_resource type="Script" uid="uid://bk67x78wske7s" path="res://Codes/EnvItems/env_inter_shop_keep.gd" id="1_rv7jd"]
+
+[node name="EnvInterShopKeep" type="Node2D"]
+script = ExtResource("1_rv7jd")

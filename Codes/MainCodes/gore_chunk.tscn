@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://ceaextsc2du6x"]
+
+[ext_resource type="Texture2D" uid="uid://30owuphhtoml" path="res://Sprites/Creatures/Gore/GoreGeneri1.png" id="1_hgy87"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_j2gxy"]
+radius = 9.05539
+
+[node name="GoreChunk" type="RigidBody2D"]
+collision_layer = 4
+collision_mask = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(2, 2)
+texture = ExtResource("1_hgy87")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_j2gxy")

@@ -1,0 +1,52 @@
+[gd_scene load_steps=7 format=3 uid="uid://cm27135jjop0l"]
+
+[ext_resource type="Texture2D" uid="uid://4gxk6owealvp" path="res://icon.svg" id="1_h7iay"]
+[ext_resource type="Script" uid="uid://dtvlbj2q8tw2b" path="res://Codes/MainCodes/player_ui.gd" id="1_qf18b"]
+[ext_resource type="PackedScene" uid="uid://dw0y7ugw5mc50" path="res://Codes/MainCodes/inter_dell.tscn" id="3_maikq"]
+[ext_resource type="PackedScene" uid="uid://0jckaxb2f2sh" path="res://Codes/UIElements/pui_creature_roster.tscn" id="4_8htbu"]
+[ext_resource type="PackedScene" uid="uid://egnmyd5ynlwd" path="res://Codes/MainCodes/player_ui_controller.tscn" id="5_7tign"]
+[ext_resource type="PackedScene" uid="uid://db1slaqjtnyha" path="res://Codes/UIElements/battle_ui.tscn" id="5_orltr"]
+
+[node name="PlayerUI" type="Node2D"]
+script = ExtResource("1_qf18b")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(64, 63)
+texture = ExtResource("1_h7iay")
+
+[node name="MoneyLabel" type="Label" parent="."]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = 1095.0
+offset_top = 1.0
+offset_right = 1152.0
+offset_bottom = 27.0
+grow_horizontal = 0
+text = "test: 30"
+horizontal_alignment = 2
+
+[node name="InterDells" type="Node2D" parent="."]
+
+[node name="A" parent="InterDells" instance=ExtResource("3_maikq")]
+visible = false
+
+[node name="B" parent="InterDells" instance=ExtResource("3_maikq")]
+visible = false
+position = Vector2(0, -31)
+
+[node name="X" parent="InterDells" instance=ExtResource("3_maikq")]
+visible = false
+position = Vector2(0, 31)
+
+[node name="Y" parent="InterDells" instance=ExtResource("3_maikq")]
+visible = false
+position = Vector2(0, 62)
+
+[node name="PUICreatureRoster" parent="." instance=ExtResource("4_8htbu")]
+
+[node name="BattleUI" parent="." instance=ExtResource("5_orltr")]
+visible = false
+
+[node name="PlayerUIController" parent="." instance=ExtResource("5_7tign")]

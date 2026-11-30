@@ -1,0 +1,480 @@
+[gd_scene load_steps=54 format=3 uid="uid://4kri40lnsl1d"]
+
+[ext_resource type="Script" uid="uid://bdj2jhe2dcsl4" path="res://Codes/MainCodes/player_character_1.gd" id="1_yvl5t"]
+[ext_resource type="PackedScene" uid="uid://bvd7m1vib53ta" path="res://Codes/MainCodes/player_controller.tscn" id="2_a2nhl"]
+[ext_resource type="Texture2D" uid="uid://jxg6donroyis" path="res://Sprites/Character/Player/HeadBald.png" id="2_h5ss1"]
+[ext_resource type="Texture2D" uid="uid://bhddnr1wg4vlo" path="res://Sprites/Character/Player/BodyBernard.png" id="3_c0l0j"]
+[ext_resource type="PackedScene" uid="uid://b81sblts2c8go" path="res://Codes/MainCodes/player_mi.tscn" id="3_ui2wd"]
+[ext_resource type="Texture2D" uid="uid://c0i3r85nm84sk" path="res://Sprites/Character/Player/LegsJeans.png" id="4_q4pu3"]
+[ext_resource type="Texture2D" uid="uid://nok6amod2olw" path="res://Sprites/Character/Player/Idle.png" id="6_os6ud"]
+[ext_resource type="Texture2D" uid="uid://dj33ccnbew72e" path="res://Sprites/Character/Player/SprintAni1.png" id="6_rdebn"]
+[ext_resource type="Texture2D" uid="uid://cd4jm7svn8wax" path="res://Sprites/Character/Player/Ranger/IdleRanger.png" id="7_5rwqu"]
+[ext_resource type="Texture2D" uid="uid://bmx5wf27103lr" path="res://Sprites/Character/Player/JumpFall.png" id="7_448rt"]
+[ext_resource type="Texture2D" uid="uid://cvmsvmgknr887" path="res://Sprites/Character/Player/SprintAni2.png" id="7_a503n"]
+[ext_resource type="Texture2D" uid="uid://cyy1buehuwedy" path="res://Sprites/Character/GandalfHardcore Female Pixel Art Character/Female Medieval Pixel Art character.png" id="7_fhqx4"]
+[ext_resource type="Texture2D" uid="uid://dq3mp4mjrybk6" path="res://Sprites/Character/Player/Jump.png" id="7_sbpeg"]
+[ext_resource type="Texture2D" uid="uid://dk8yo6v4coiy5" path="res://Sprites/Character/Player/SprintAni3.png" id="8_28lui"]
+[ext_resource type="Texture2D" uid="uid://cuw0bl83yf2sd" path="res://Sprites/Character/Player/Ranger/JumpFallRanger2.png" id="8_yrovj"]
+[ext_resource type="Texture2D" uid="uid://b4j3lhco2o57i" path="res://Sprites/Character/Player/Ranger/JumpFallRanger1.png" id="9_al4y8"]
+[ext_resource type="Texture2D" uid="uid://d1sy4w6oxx0gu" path="res://Sprites/Character/Player/SprintAni4.png" id="9_jq70n"]
+[ext_resource type="Texture2D" uid="uid://5yeodperfect" path="res://Sprites/Character/Player/SprintAni5.png" id="10_1cdvy"]
+[ext_resource type="Texture2D" uid="uid://bcrwn164eomm4" path="res://Sprites/Character/Player/Ranger/SprintAniRanger1.png" id="10_k371j"]
+[ext_resource type="Texture2D" uid="uid://b1la5tvl8qdec" path="res://Sprites/Character/Player/Ranger/SprintAniRanger2.png" id="11_1nqgg"]
+[ext_resource type="Texture2D" uid="uid://pwtfp86g2u4u" path="res://Sprites/Character/Player/SprintAni6.png" id="11_t1pcg"]
+[ext_resource type="Texture2D" uid="uid://b60c6vb7elvhy" path="res://Sprites/Character/Player/Ranger/SprintAniRanger3.png" id="12_pko4c"]
+[ext_resource type="Texture2D" uid="uid://idvasyvqjxvc" path="res://Sprites/Character/Player/WallSlide.png" id="13_4ds88"]
+[ext_resource type="Texture2D" uid="uid://ceg258r42dj2" path="res://Sprites/Character/Player/Ranger/SprintAniRanger4.png" id="13_vx1k8"]
+[ext_resource type="Texture2D" uid="uid://c1adji5fivi4m" path="res://Sprites/Character/Player/Ranger/SprintAniRanger5.png" id="14_8qsgi"]
+[ext_resource type="Texture2D" uid="uid://blugnyldfyr6w" path="res://Sprites/Character/Player/Ranger/SprintAniRanger6.png" id="15_bh2m8"]
+[ext_resource type="Texture2D" uid="uid://buw3hiydtfw2l" path="res://Sprites/Character/Player/Ranger/WallSlideRanger.png" id="16_nn6sh"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o52c0"]
+atlas = ExtResource("7_fhqx4")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tndyq"]
+atlas = ExtResource("7_fhqx4")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tw1nc"]
+atlas = ExtResource("7_fhqx4")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o0oap"]
+atlas = ExtResource("7_fhqx4")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2sh1r"]
+atlas = ExtResource("7_fhqx4")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r5uuc"]
+atlas = ExtResource("7_fhqx4")
+region = Rect2(0, 256, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ml2aw"]
+atlas = ExtResource("7_fhqx4")
+region = Rect2(64, 256, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h7skg"]
+atlas = ExtResource("7_fhqx4")
+region = Rect2(128, 256, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8ck8o"]
+atlas = ExtResource("7_fhqx4")
+region = Rect2(192, 256, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7bqcb"]
+atlas = ExtResource("7_fhqx4")
+region = Rect2(0, 192, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bq31u"]
+atlas = ExtResource("7_fhqx4")
+region = Rect2(64, 192, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1b2lk"]
+atlas = ExtResource("7_fhqx4")
+region = Rect2(128, 192, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_611p2"]
+atlas = ExtResource("7_fhqx4")
+region = Rect2(192, 192, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8cnct"]
+atlas = ExtResource("7_fhqx4")
+region = Rect2(0, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_or13p"]
+atlas = ExtResource("7_fhqx4")
+region = Rect2(64, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_llq2s"]
+atlas = ExtResource("7_fhqx4")
+region = Rect2(128, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jn3su"]
+atlas = ExtResource("7_fhqx4")
+region = Rect2(192, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8m4dp"]
+atlas = ExtResource("7_fhqx4")
+region = Rect2(256, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_88b6f"]
+atlas = ExtResource("7_fhqx4")
+region = Rect2(320, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lmp34"]
+atlas = ExtResource("7_fhqx4")
+region = Rect2(384, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bf51g"]
+atlas = ExtResource("7_fhqx4")
+region = Rect2(448, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_725wn"]
+atlas = ExtResource("7_fhqx4")
+region = Rect2(64, 384, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1sedd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o52c0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tndyq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tw1nc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o0oap")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2sh1r")
+}],
+"loop": true,
+"name": &"Ranger_default",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r5uuc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ml2aw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h7skg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8ck8o")
+}],
+"loop": true,
+"name": &"Ranger_fall",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7bqcb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bq31u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1b2lk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_611p2")
+}],
+"loop": true,
+"name": &"Ranger_jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8cnct")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_or13p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_llq2s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jn3su")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8m4dp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_88b6f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lmp34")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bf51g")
+}],
+"loop": true,
+"name": &"Ranger_sprint",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_725wn")
+}],
+"loop": true,
+"name": &"Ranger_wallslide",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_os6ud")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_448rt")
+}],
+"loop": true,
+"name": &"fall",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_sbpeg")
+}],
+"loop": true,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"new_animation",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_rdebn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_a503n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_28lui")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_jq70n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_1cdvy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_t1pcg")
+}],
+"loop": true,
+"name": &"sprint",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_4ds88")
+}],
+"loop": true,
+"name": &"wallslide",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kajal"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_5rwqu")
+}],
+"loop": true,
+"name": &"Ranger_default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_yrovj")
+}],
+"loop": true,
+"name": &"Ranger_fall",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_al4y8")
+}],
+"loop": true,
+"name": &"Ranger_jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_k371j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_1nqgg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_pko4c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_vx1k8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_8qsgi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_bh2m8")
+}],
+"loop": true,
+"name": &"Ranger_sprint",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_nn6sh")
+}],
+"loop": true,
+"name": &"Ranger_wallslide",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_os6ud")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_448rt")
+}],
+"loop": true,
+"name": &"fall",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_sbpeg")
+}],
+"loop": true,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"new_animation",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_rdebn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_a503n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_28lui")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_jq70n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_1cdvy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_t1pcg")
+}],
+"loop": true,
+"name": &"sprint",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_4ds88")
+}],
+"loop": true,
+"name": &"wallslide",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tbun6"]
+size = Vector2(8, 31)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6x1g1"]
+size = Vector2(8, 33)
+
+[node name="PlayerCharacter1" type="CharacterBody2D"]
+script = ExtResource("1_yvl5t")
+
+[node name="Label" type="Label" parent="."]
+visible = false
+offset_left = -20.0
+offset_top = -33.0
+offset_right = 20.0
+offset_bottom = -10.0
+
+[node name="PlayerController" parent="." instance=ExtResource("2_a2nhl")]
+
+[node name="PlayerMI" parent="." instance=ExtResource("3_ui2wd")]
+
+[node name="Sprites" type="Node2D" parent="."]
+scale = Vector2(-1, 1)
+
+[node name="Head" type="Sprite2D" parent="Sprites"]
+visible = false
+texture = ExtResource("2_h5ss1")
+hframes = 8
+
+[node name="Body" type="Sprite2D" parent="Sprites"]
+visible = false
+texture = ExtResource("3_c0l0j")
+hframes = 8
+vframes = 6
+
+[node name="Legs" type="Sprite2D" parent="Sprites"]
+visible = false
+texture = ExtResource("4_q4pu3")
+hframes = 8
+vframes = 3
+frame = 1
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Sprites"]
+position = Vector2(0, 3)
+sprite_frames = SubResource("SpriteFrames_1sedd")
+animation = &"Ranger_default"
+
+[node name="AnimatedSprite2D1" type="AnimatedSprite2D" parent="Sprites"]
+visible = false
+position = Vector2(0, 3)
+sprite_frames = SubResource("SpriteFrames_kajal")
+animation = &"Ranger_sprint"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 16.5)
+shape = SubResource("RectangleShape2D_tbun6")
+
+[node name="MainTimer" type="Node" parent="."]
+
+[node name="RemoveXForceTimer" type="Timer" parent="MainTimer"]
+
+[node name="FGTimers" type="Node" parent="."]
+
+[node name="FloorJumpTimer" type="Timer" parent="FGTimers"]
+
+[node name="FloatingGroundTimer" type="Timer" parent="FGTimers"]
+
+[node name="WallJumps" type="Node2D" parent="."]
+
+[node name="Left" type="RayCast2D" parent="WallJumps"]
+position = Vector2(0, 12)
+target_position = Vector2(-5, 0)
+
+[node name="Right" type="RayCast2D" parent="WallJumps"]
+position = Vector2(0, 12)
+target_position = Vector2(5, 0)
+
+[node name="SelfArea" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SelfArea"]
+position = Vector2(0, 16.5)
+shape = SubResource("RectangleShape2D_6x1g1")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+visible = false
+
+[connection signal="timeout" from="MainTimer/RemoveXForceTimer" to="." method="_on_remove_x_force_timer_timeout"]
+[connection signal="timeout" from="FGTimers/FloorJumpTimer" to="." method="_on_floor_jump_timer_timeout"]
+[connection signal="timeout" from="FGTimers/FloatingGroundTimer" to="." method="_on_floating_ground_timer_timeout"]
+[connection signal="area_entered" from="SelfArea" to="." method="_on_self_area_area_entered"]
+[connection signal="area_exited" from="SelfArea" to="." method="_on_self_area_area_exited"]

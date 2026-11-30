@@ -1,0 +1,38 @@
+[gd_scene load_steps=3 format=3 uid="uid://c4gvhce3adqpg"]
+
+[ext_resource type="Theme" uid="uid://holuxt4j53i0" path="res://Codes/UIElements/Themes/BattleUIMainText.tres" id="1_xi5pr"]
+
+[sub_resource type="Theme" id="Theme_mg82u"]
+VBoxContainer/constants/separation = -5
+
+[node name="BUIOptionSect1" type="VBoxContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_mg82u")
+
+[node name="Option1" type="Label" parent="."]
+layout_mode = 2
+theme = ExtResource("1_xi5pr")
+
+[node name="Option2" type="Label" parent="."]
+layout_mode = 2
+theme = ExtResource("1_xi5pr")
+
+[node name="Option3" type="Label" parent="."]
+layout_mode = 2
+theme = ExtResource("1_xi5pr")
+
+[node name="Option4" type="Label" parent="."]
+layout_mode = 2
+theme = ExtResource("1_xi5pr")
+
+[node name="Option5" type="Label" parent="."]
+layout_mode = 2
+theme = ExtResource("1_xi5pr")
+
+[node name="Option6" type="Label" parent="."]
+layout_mode = 2
+theme = ExtResource("1_xi5pr")

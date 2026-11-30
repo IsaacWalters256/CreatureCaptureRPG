@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cm3p8oq3tmudk"]
+
+[ext_resource type="Script" uid="uid://byam7n616gps8" path="res://Codes/MainCodes/move_dictionary.gd" id="1_hnr58"]
+
+[node name="MoveDictionary" type="Node"]
+script = ExtResource("1_hnr58")

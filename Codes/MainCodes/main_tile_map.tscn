@@ -1,0 +1,40 @@
+[gd_scene load_steps=4 format=3 uid="uid://xn4vmc331sj1"]
+
+[ext_resource type="Texture2D" uid="uid://dlojmi26uv67b" path="res://Sprites/Tiles/TestTilesSet2.png" id="2_ecjt7"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_be420"]
+texture = ExtResource("2_ecjt7")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(0, 3, 8, 3, 8, 8, 0, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 3, 8, 3, 8, 8, -8, 8)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 3, 0, 3, 0, 8, -8, 8)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(0, -8, 8, -8, 8, 8, 0, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 0, -8, 0, 8, -8, 8)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(0, -8, 8, -8, 8, 8, -8, 8, -8, 3, 0, 3)
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 1.5, -8, 1.5)
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 0, -8, 0, 3.07559, 8, 3, 8, 8, -8, 8)
+0:3/0 = 0
+0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(0, -8, 8, -8, 8, 3, 0, 3)
+2:3/0 = 0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 0, -8, 0, 3, -8, 3)
+1:4/0 = 0
+2:4/0 = 0
+0:4/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_ilasi"]
+physics_layer_0/collision_layer = 3
+physics_layer_0/collision_mask = 3
+sources/2 = SubResource("TileSetAtlasSource_be420")
+
+[node name="MainTileMap" type="TileMap"]
+tile_set = SubResource("TileSet_ilasi")
+format = 2

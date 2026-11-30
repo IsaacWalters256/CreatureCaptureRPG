@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://b8sb2ivuxvfk1"]
+
+[ext_resource type="Script" uid="uid://rvsv7rse3gmf" path="res://Codes/EnvItems/env_inter_shop_item.gd" id="1_brd7i"]
+[ext_resource type="PackedScene" uid="uid://q0umj68mleuk" path="res://Codes/MainCodes/creature_ddictionary.tscn" id="2_1d8g0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_45ffs"]
+size = Vector2(16, 8)
+
+[node name="EvnInterShopItem" type="Node2D"]
+script = ExtResource("1_brd7i")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("RectangleShape2D_45ffs")
+
+[node name="BaseSprite" type="Sprite2D" parent="."]
+
+[node name="CreatureDictionary" parent="." instance=ExtResource("2_1d8g0")]

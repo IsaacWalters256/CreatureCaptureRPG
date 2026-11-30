@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://0jckaxb2f2sh"]
+
+[ext_resource type="Script" uid="uid://dhsjf7636q6fi" path="res://Codes/UIElements/pui_creature_roster.gd" id="1_jt52q"]
+[ext_resource type="PackedScene" uid="uid://dy10ax7icync2" path="res://Codes/UIElements/pui_creature_roster_item.tscn" id="2_ua3jl"]
+[ext_resource type="PackedScene" uid="uid://cn3t7u03o7nn7" path="res://Codes/UIElements/pui_level_pointer.tscn" id="3_rv4uj"]
+
+[node name="PUICreatureRoster" type="Node2D"]
+script = ExtResource("1_jt52q")
+
+[node name="CRC" type="Node2D" parent="."]
+
+[node name="PUICreatureRosterItem1" parent="CRC" instance=ExtResource("2_ua3jl")]
+position = Vector2(40, 40)
+
+[node name="PUICreatureRosterItem2" parent="CRC" instance=ExtResource("2_ua3jl")]
+position = Vector2(40, 120)
+
+[node name="PUICreatureRosterItem3" parent="CRC" instance=ExtResource("2_ua3jl")]
+position = Vector2(40, 200)
+
+[node name="PUILevelPointer" parent="." instance=ExtResource("3_rv4uj")]
+visible = false
+position = Vector2(680, 64)
