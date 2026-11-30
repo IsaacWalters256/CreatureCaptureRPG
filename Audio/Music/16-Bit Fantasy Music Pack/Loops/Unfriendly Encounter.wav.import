@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://duc732ko21q2m"
+path="res://.godot/imported/Unfriendly Encounter.wav-e33b2d857ed1f026ded76e9a5973a4ae.sample"
+
+[deps]
+
+source_file="res://Audio/Music/16-Bit Fantasy Music Pack/Loops/Unfriendly Encounter.wav"
+dest_files=["res://.godot/imported/Unfriendly Encounter.wav-e33b2d857ed1f026ded76e9a5973a4ae.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

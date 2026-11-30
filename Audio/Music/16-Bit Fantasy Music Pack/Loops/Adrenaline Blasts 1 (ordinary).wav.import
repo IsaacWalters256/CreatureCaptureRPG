@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://b7jmkwdxgwytd"
+path="res://.godot/imported/Adrenaline Blasts 1 (ordinary).wav-1f98986a4bdd82218ba354d5739fbe18.sample"
+
+[deps]
+
+source_file="res://Audio/Music/16-Bit Fantasy Music Pack/Loops/Adrenaline Blasts 1 (ordinary).wav"
+dest_files=["res://.godot/imported/Adrenaline Blasts 1 (ordinary).wav-1f98986a4bdd82218ba354d5739fbe18.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

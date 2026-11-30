@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://tmksds0p1tk4"
+path="res://.godot/imported/Negative Event 2 (unpleasant).wav-479a152c2874bf17f124893503017f53.sample"
+
+[deps]
+
+source_file="res://Audio/Music/16-Bit Fantasy Music Pack/Events/Negative Event 2 (unpleasant).wav"
+dest_files=["res://.godot/imported/Negative Event 2 (unpleasant).wav-479a152c2874bf17f124893503017f53.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

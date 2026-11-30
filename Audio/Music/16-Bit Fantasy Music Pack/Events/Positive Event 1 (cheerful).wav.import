@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://deb64s7gi7w1w"
+path="res://.godot/imported/Positive Event 1 (cheerful).wav-f8ff17e0dd365c2886f687f808ab8352.sample"
+
+[deps]
+
+source_file="res://Audio/Music/16-Bit Fantasy Music Pack/Events/Positive Event 1 (cheerful).wav"
+dest_files=["res://.godot/imported/Positive Event 1 (cheerful).wav-f8ff17e0dd365c2886f687f808ab8352.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

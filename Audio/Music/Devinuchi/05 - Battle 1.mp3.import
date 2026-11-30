@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://yr5hhyllnrvc"
+path="res://.godot/imported/05 - Battle 1.mp3-72d61ebefb9ee58c2179f1ce8b2e0e34.mp3str"
+
+[deps]
+
+source_file="res://Audio/Music/Devinuchi/05 - Battle 1.mp3"
+dest_files=["res://.godot/imported/05 - Battle 1.mp3-72d61ebefb9ee58c2179f1ce8b2e0e34.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

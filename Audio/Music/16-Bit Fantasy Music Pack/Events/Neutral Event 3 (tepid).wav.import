@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://eumyv7bvgycr"
+path="res://.godot/imported/Neutral Event 3 (tepid).wav-d82bd707f3b80a92c9c4189a61ead27f.sample"
+
+[deps]
+
+source_file="res://Audio/Music/16-Bit Fantasy Music Pack/Events/Neutral Event 3 (tepid).wav"
+dest_files=["res://.godot/imported/Neutral Event 3 (tepid).wav-d82bd707f3b80a92c9c4189a61ead27f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://di4q5egp3qvp3"
+path="res://.godot/imported/Neutral Event 2 (mild).wav-dab534202118e3a1d0f110d9fb455e06.sample"
+
+[deps]
+
+source_file="res://Audio/Music/16-Bit Fantasy Music Pack/Events/Neutral Event 2 (mild).wav"
+dest_files=["res://.godot/imported/Neutral Event 2 (mild).wav-dab534202118e3a1d0f110d9fb455e06.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

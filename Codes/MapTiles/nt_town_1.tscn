@@ -1,0 +1,138 @@
+[gd_scene load_steps=12 format=3 uid="uid://csl42jldgukq0"]
+
+[ext_resource type="Texture2D" uid="uid://bl3m2qiu1ovq6" path="res://Sprites/GandalfHardcore/Terrain/GandalfHardcore Pixel Art Medieval Fantasy Assets/Dark Forest Background/Dark Forest Background.png" id="1_kwmjp"]
+[ext_resource type="Texture2D" uid="uid://bj1et3d7vn67t" path="res://Sprites/GandalfHardcore/Terrain/GandalfHardcore Pixel Art Medieval Fantasy Assets/Dark Forest Background/Dark Forest Background Top.png" id="2_e6dg2"]
+[ext_resource type="Texture2D" uid="uid://bdv83dqip3fkt" path="res://Sprites/GandalfHardcore/Terrain/GandalfHardcore Pixel Art Medieval Fantasy Assets/Dark Forest Tiles.png" id="3_e6dg2"]
+[ext_resource type="Texture2D" uid="uid://7wocu4u7lko8" path="res://Sprites/GandalfHardcore/Terrain/GandalfHardcore Pixel Art Medieval Fantasy Assets/Dragon Head.png" id="4_xxmy5"]
+[ext_resource type="Texture2D" uid="uid://c6k3c8dk8k7p5" path="res://Sprites/GandalfHardcore/Terrain/GandalfHardcore Pixel Art Medieval Fantasy Assets/Fall Tree.png" id="5_da6w7"]
+[ext_resource type="Texture2D" uid="uid://cccqoewfo0y7u" path="res://Sprites/GandalfHardcore/Terrain/GandalfHardcore Pixel Art Medieval Fantasy Assets/Damaged Tree.png" id="6_mn2u1"]
+[ext_resource type="PackedScene" uid="uid://b8sb2ivuxvfk1" path="res://Codes/EnvItems/env_inter_shop_item.tscn" id="7_fu3ha"]
+[ext_resource type="PackedScene" uid="uid://cinlou0fmqi6k" path="res://Codes/EnvItems/env_inter_shop_keep.tscn" id="8_qy2sn"]
+[ext_resource type="PackedScene" uid="uid://3nex4j8dcy6g" path="res://Codes/EnvItems/env_inter_creature_battle.tscn" id="9_cmg0r"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xxmy5"]
+texture = ExtResource("3_e6dg2")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16, -16, -16)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16, -16, -16)
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+4:0/0 = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+5:0/0 = 0
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+5:2/0 = 0
+5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+4:2/0 = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16, -16, -16)
+6:0/0 = 0
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16, -16, -16)
+7:0/0 = 0
+7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16, -16, -16)
+8:0/0 = 0
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+8:1/0 = 0
+8:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+8:2/0 = 0
+8:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+7:2/0 = 0
+7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+6:2/0 = 0
+6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+6:1/0 = 0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+9:1/0 = 0
+9:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16, -16, -16)
+10:0/0 = 0
+10:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+10:1/0 = 0
+10:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16, -16, -16)
+10:2/0 = 0
+10:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16, -16, -16)
+11:1/0 = 0
+11:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+12:0/0 = 0
+12:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+12:1/0 = 0
+12:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+12:2/0 = 0
+12:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+13:0/0 = 0
+13:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 16, 16, -16, 16, 16)
+13:1/0 = 0
+14:0/0 = 0
+14:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, 16, -16, 16, -16, -16)
+14:1/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_da6w7"]
+tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_xxmy5")
+
+[node name="nt_town_1" type="Node2D"]
+
+[node name="Parallax2D" type="Parallax2D" parent="."]
+scroll_scale = Vector2(1.1, 1)
+repeat_times = 6
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D"]
+texture = ExtResource("1_kwmjp")
+
+[node name="Parallax2D2" type="Parallax2D" parent="."]
+scroll_scale = Vector2(1.5, 1)
+repeat_times = 6
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D2"]
+texture = ExtResource("2_e6dg2")
+
+[node name="TileMap" type="TileMap" parent="."]
+tile_set = SubResource("TileSet_da6w7")
+format = 2
+layer_0/tile_data = PackedInt32Array(262142, 65536, 0, 262143, 65536, 0, 196608, 65536, 0, 196609, 65536, 0, 196610, 65536, 0, 196611, 65536, 0, 262147, 65536, 1, 327678, 65536, 1, 196612, 65536, 0, 196613, 65536, 0, 196614, 65536, 0, 196615, 65536, 0, 262141, 65536, 0, 262140, 65536, 0, 262139, 65536, 0, 262138, 0, 0, 196616, 131072, 0, 262152, 131072, 1, 327688, 131072, 1, 327674, 0, 1, 393210, 0, 1, 327676, 65536, 1, 327677, 65536, 1, 327675, 65536, 1, 327679, 65536, 1, 262144, 65536, 1, 262145, 65536, 1, 262146, 65536, 1, 262148, 65536, 1, 262149, 65536, 1, 262150, 65536, 1, 262151, 65536, 1, 327687, 65536, 1, 327686, 65536, 1, 327685, 65536, 1, 327684, 65536, 1, 327683, 65536, 1, 327682, 65536, 1, 327681, 65536, 1, 327680, 65536, 1, 393215, 65536, 1, 393214, 65536, 1, 393213, 65536, 1, 393212, 65536, 1, 393211, 65536, 1)
+
+[node name="DragonHead" type="Sprite2D" parent="."]
+position = Vector2(55, 73)
+texture = ExtResource("4_xxmy5")
+
+[node name="FallTree" type="Sprite2D" parent="."]
+position = Vector2(160, 40)
+texture = ExtResource("5_da6w7")
+
+[node name="DamagedTree" type="Sprite2D" parent="."]
+position = Vector2(-81, 41)
+texture = ExtResource("6_mn2u1")
+
+[node name="EvnInterShopItem" parent="." instance=ExtResource("7_fu3ha")]
+position = Vector2(-171, 87)
+for_sale = "Ladybug"
+base_price = 5
+linked_shop = "EnvInterShopKeep"
+quantity = 3
+
+[node name="EnvInterShopKeep" parent="." instance=ExtResource("8_qy2sn")]
+position = Vector2(-190, 60)
+
+[node name="EnvInterCreatureBattle" parent="." instance=ExtResource("9_cmg0r")]
+position = Vector2(47, 93)

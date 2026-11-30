@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cl5ehwf1swew1"
+path="res://.godot/imported/22 - The Final of The Fantasy.mp3-91ea03559c0ed3f1c3132c1c98f48447.mp3str"
+
+[deps]
+
+source_file="res://Audio/Music/Devinuchi/22 - The Final of The Fantasy.mp3"
+dest_files=["res://.godot/imported/22 - The Final of The Fantasy.mp3-91ea03559c0ed3f1c3132c1c98f48447.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

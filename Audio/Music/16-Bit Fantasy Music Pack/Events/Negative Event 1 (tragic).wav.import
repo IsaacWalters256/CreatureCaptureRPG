@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cx6vkh65ejqtf"
+path="res://.godot/imported/Negative Event 1 (tragic).wav-8d8b90486d434adbcdc334ca2ab9c242.sample"
+
+[deps]
+
+source_file="res://Audio/Music/16-Bit Fantasy Music Pack/Events/Negative Event 1 (tragic).wav"
+dest_files=["res://.godot/imported/Negative Event 1 (tragic).wav-8d8b90486d434adbcdc334ca2ab9c242.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dcy467p6kilfx"
+path="res://.godot/imported/Dark Fog.wav-99a7ad37c2e7f954ad2bee08cb204f5b.sample"
+
+[deps]
+
+source_file="res://Audio/Music/16-Bit Fantasy Music Pack/Loops/Dark Fog.wav"
+dest_files=["res://.godot/imported/Dark Fog.wav-99a7ad37c2e7f954ad2bee08cb204f5b.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cqhcmqrpedvtx"
+path="res://.godot/imported/03 - For What Remains.wav-797d7c2c0d3249860aa405afa056ef39.sample"
+
+[deps]
+
+source_file="res://Audio/Music/Devinuchi/03 - For What Remains.wav"
+dest_files=["res://.godot/imported/03 - For What Remains.wav-797d7c2c0d3249860aa405afa056ef39.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,4 +1,4 @@
-[gd_scene load_steps=409 format=3 uid="uid://7r2e7cdr5t7v"]
+[gd_scene load_steps=410 format=3 uid="uid://7r2e7cdr5t7v"]
 
 [ext_resource type="Script" uid="uid://dqlw6ekox32g6" path="res://Codes/Creatures/creature.gd" id="1_bkwvw"]
 [ext_resource type="Texture2D" uid="uid://4gxk6owealvp" path="res://icon.svg" id="2_aroco"]
@@ -405,6 +405,7 @@
 [ext_resource type="Texture2D" uid="uid://bbpvt30iynnww" path="res://Sprites/Creatures/Gore/GoreTombstone2.png" id="315_w7y1a"]
 [ext_resource type="Texture2D" uid="uid://couttqikf1ryc" path="res://Sprites/Creatures/TombstoneAnimationsWalk2.png" id="316_4puiv"]
 [ext_resource type="Texture2D" uid="uid://deu3hts66ghwq" path="res://Sprites/Creatures/TombstoneAnimationsWalk1.png" id="317_m5v68"]
+[ext_resource type="Texture2D" uid="uid://mpnqsq0ftv7o" path="res://Sprites/MiniMonsters/ElementalMonsters.png" id="401_tji07"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_d8i6o"]
 animations = [{
@@ -4088,9 +4089,17 @@ animations = [{
 script = ExtResource("1_bkwvw")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+visible = false
 position = Vector2(0, -8)
 sprite_frames = SubResource("SpriteFrames_d8i6o")
 animation = &"Fairy_attack1"
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-8, -16)
+texture = ExtResource("401_tji07")
+centered = false
+hframes = 21
+vframes = 21
 
 [node name="StaticBody2D" type="CharacterBody2D" parent="."]
 collision_layer = 4

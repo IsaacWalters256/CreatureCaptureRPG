@@ -1,4 +1,4 @@
-[gd_scene load_steps=53 format=3 uid="uid://chfx4xksxfry0"]
+[gd_scene load_steps=49 format=3 uid="uid://chfx4xksxfry0"]
 
 [ext_resource type="Texture2D" uid="uid://dujmf5kyyn0lq" path="res://Sprites/Tiles/Backdrops/BackAlley1.png" id="1_pyoai"]
 [ext_resource type="Texture2D" uid="uid://tud0r5o6e3l2" path="res://Sprites/Tiles/Backdrops/Castle1M1.png" id="2_eh4hi"]
@@ -46,10 +46,6 @@
 [ext_resource type="Texture2D" uid="uid://02hda8m6jxlf" path="res://Sprites/Tiles/Backdrops/WaywardDocks.png" id="40_2fefw"]
 [ext_resource type="Texture2D" uid="uid://dmrhs4182d1l1" path="res://Sprites/Tiles/Backdrops/WizardTower1.png" id="41_qmgyb"]
 [ext_resource type="Texture2D" uid="uid://2jqtfoj0ggbv" path="res://Sprites/Tiles/oopsallfloor.png" id="43_ycuaw"]
-[ext_resource type="Texture2D" uid="uid://m2cl2rfpn17t" path="res://Sprites/Tiles/GandalfHardcore Desert Tiles 32x32.png" id="47_h78j4"]
-[ext_resource type="Texture2D" uid="uid://ea07ht6ipdsc" path="res://Sprites/Character/GandalfHardcore Female Pixel Art Character/Female Medieval Pixel Art character Lantern.png" id="48_pugri"]
-[ext_resource type="Texture2D" uid="uid://bw5thklcw4le" path="res://Sprites/Character/GandalfHardcore Female Pixel Art Character/Harp.png" id="49_4ku5i"]
-[ext_resource type="Texture2D" uid="uid://dj3jsrj3uoknv" path="res://Sprites/Character/GandalfHardcore Female Pixel Art Character/portrait 64x64.png" id="50_5jw1g"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xigf0"]
 texture = ExtResource("43_ycuaw")
@@ -430,19 +426,3 @@ creatures = [["Tombstone", 6], ["Spore Core", 6], ["Illumanati", 6], ["K", 0], [
 [node name="EnvInterCreatureBattle24" parent="." instance=ExtResource("15_uxd4o")]
 position = Vector2(1085, 1019)
 creatures = [["Wasp", 6], ["Wasp", 6], ["Wasp", 6], ["K", 0], ["K", 0], ["K", 0]]
-
-[node name="GandalfHardcoreDesertTiles32x32" type="Sprite2D" parent="."]
-position = Vector2(-67, -119)
-texture = ExtResource("47_h78j4")
-
-[node name="FemaleMedievalPixelArtCharacterLantern" type="Sprite2D" parent="."]
-position = Vector2(134, 62)
-texture = ExtResource("48_pugri")
-
-[node name="Harp" type="Sprite2D" parent="."]
-position = Vector2(196, 1)
-texture = ExtResource("49_4ku5i")
-
-[node name="Portrait64x64" type="Sprite2D" parent="."]
-position = Vector2(378, -28)
-texture = ExtResource("50_5jw1g")

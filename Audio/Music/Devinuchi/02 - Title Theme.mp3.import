@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dkrr1fimy23qv"
+path="res://.godot/imported/02 - Title Theme.mp3-21b309480eb42241bb6f7255f6cf2755.mp3str"
+
+[deps]
+
+source_file="res://Audio/Music/Devinuchi/02 - Title Theme.mp3"
+dest_files=["res://.godot/imported/02 - Title Theme.mp3-21b309480eb42241bb6f7255f6cf2755.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cl15ump4bnsny"
+path="res://.godot/imported/02 - For Courage.wav-c9243eb7764e401b9017c15946ba5cb2.sample"
+
+[deps]
+
+source_file="res://Audio/Music/Devinuchi/02 - For Courage.wav"
+dest_files=["res://.godot/imported/02 - For Courage.wav-c9243eb7764e401b9017c15946ba5cb2.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

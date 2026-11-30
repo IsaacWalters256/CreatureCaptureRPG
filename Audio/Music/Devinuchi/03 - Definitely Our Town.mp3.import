@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c1g3o4hp0eb5b"
+path="res://.godot/imported/03 - Definitely Our Town.mp3-cf551618ac95bb3e61b3b8f91849d8ac.mp3str"
+
+[deps]
+
+source_file="res://Audio/Music/Devinuchi/03 - Definitely Our Town.mp3"
+dest_files=["res://.godot/imported/03 - Definitely Our Town.mp3-cf551618ac95bb3e61b3b8f91849d8ac.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

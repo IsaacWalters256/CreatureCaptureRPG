@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b4ytbeptl5tkp"
+path="res://.godot/imported/17 - Decisive Battle 2 - The Calamity.mp3-03c8db14eb7ae4f670f49de790758dfd.mp3str"
+
+[deps]
+
+source_file="res://Audio/Music/Devinuchi/17 - Decisive Battle 2 - The Calamity.mp3"
+dest_files=["res://.godot/imported/17 - Decisive Battle 2 - The Calamity.mp3-03c8db14eb7ae4f670f49de790758dfd.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

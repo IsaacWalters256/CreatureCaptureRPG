@@ -1,4 +1,4 @@
-[gd_scene load_steps=54 format=3 uid="uid://4kri40lnsl1d"]
+[gd_scene load_steps=55 format=3 uid="uid://4kri40lnsl1d"]
 
 [ext_resource type="Script" uid="uid://bdj2jhe2dcsl4" path="res://Codes/MainCodes/player_character_1.gd" id="1_yvl5t"]
 [ext_resource type="PackedScene" uid="uid://bvd7m1vib53ta" path="res://Codes/MainCodes/player_controller.tscn" id="2_a2nhl"]
@@ -14,6 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://cyy1buehuwedy" path="res://Sprites/Character/GandalfHardcore Female Pixel Art Character/Female Medieval Pixel Art character.png" id="7_fhqx4"]
 [ext_resource type="Texture2D" uid="uid://dq3mp4mjrybk6" path="res://Sprites/Character/Player/Jump.png" id="7_sbpeg"]
 [ext_resource type="Texture2D" uid="uid://dk8yo6v4coiy5" path="res://Sprites/Character/Player/SprintAni3.png" id="8_28lui"]
+[ext_resource type="Texture2D" uid="uid://c8sbinlgc1buv" path="res://Sprites/GandalfHardcore/MoveCharacters/GandalfHardcore Female Pixel Art Character/Female Medieval Pixel Art character-export.png" id="8_o52c0"]
 [ext_resource type="Texture2D" uid="uid://cuw0bl83yf2sd" path="res://Sprites/Character/Player/Ranger/JumpFallRanger2.png" id="8_yrovj"]
 [ext_resource type="Texture2D" uid="uid://b4j3lhco2o57i" path="res://Sprites/Character/Player/Ranger/JumpFallRanger1.png" id="9_al4y8"]
 [ext_resource type="Texture2D" uid="uid://d1sy4w6oxx0gu" path="res://Sprites/Character/Player/SprintAni4.png" id="9_jq70n"]
@@ -49,19 +50,19 @@ atlas = ExtResource("7_fhqx4")
 region = Rect2(256, 0, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_r5uuc"]
-atlas = ExtResource("7_fhqx4")
+atlas = ExtResource("8_o52c0")
 region = Rect2(0, 256, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ml2aw"]
-atlas = ExtResource("7_fhqx4")
+atlas = ExtResource("8_o52c0")
 region = Rect2(64, 256, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_h7skg"]
-atlas = ExtResource("7_fhqx4")
+atlas = ExtResource("8_o52c0")
 region = Rect2(128, 256, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_8ck8o"]
-atlas = ExtResource("7_fhqx4")
+atlas = ExtResource("8_o52c0")
 region = Rect2(192, 256, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7bqcb"]

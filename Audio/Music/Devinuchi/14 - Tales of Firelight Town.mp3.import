@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d3melj4c15kwt"
+path="res://.godot/imported/14 - Tales of Firelight Town.mp3-268a238080a4d38086cb07e82c403dd9.mp3str"
+
+[deps]
+
+source_file="res://Audio/Music/Devinuchi/14 - Tales of Firelight Town.mp3"
+dest_files=["res://.godot/imported/14 - Tales of Firelight Town.mp3-268a238080a4d38086cb07e82c403dd9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

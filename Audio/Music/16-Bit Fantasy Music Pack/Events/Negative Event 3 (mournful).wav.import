@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://u2ktbsshg2vk"
+path="res://.godot/imported/Negative Event 3 (mournful).wav-1a94e68b17d928f532864adabff721c6.sample"
+
+[deps]
+
+source_file="res://Audio/Music/16-Bit Fantasy Music Pack/Events/Negative Event 3 (mournful).wav"
+dest_files=["res://.godot/imported/Negative Event 3 (mournful).wav-1a94e68b17d928f532864adabff721c6.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
