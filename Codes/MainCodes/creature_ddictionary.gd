@@ -1,5 +1,15 @@
 extends Node
 
+#creature name as the key
+#sprite into: which sheet, and frame #
+#remove levels? have it be based on cooking to give it stats and they start with their moves
+#remove how we currently capture creatures, incorperate a diffrent mechanic you use later on?
+	#maybe giving them diffrent foods depending on what they like
+#food they like: diffrent foods increase diffrent stats if the creature is happy
+#a certain creature might not like defence foods so to raise its defence you need to make it happy
+#They don't explode on death or die, they return to the ethral realm for resummoning
+#maybe summoning one of your creatures is a move? simular to mtg or yuugio
+#so it's not about raising their stats at all, its more like a deckbuilder game and you are trying to draw the ones you want
 
 var cd = {
 	"xp_for_level": [1,4,8,12,16,20,100000],#6 is current max?

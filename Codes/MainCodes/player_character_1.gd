@@ -10,7 +10,7 @@ var gravity = 1150
 var under_water_gravity = 100
 var speed = 15000
 var current_speed = 0
-var jump_height = -450
+var jump_height = -555#-450
 var motion = Vector2()
 var apply_x_force = 0
 var direction = 0
@@ -42,7 +42,7 @@ func _ready():
 
 func half_jump():
 	if motion.y < 0:
-		motion.y = motion.y * 0.3
+		motion.y = motion.y * 0.6
 
 func _physics_process(delta):
 	#if is_interacting[0] == true: #change this all to just ref the main node

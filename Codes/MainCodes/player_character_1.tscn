@@ -29,6 +29,124 @@
 [ext_resource type="Texture2D" uid="uid://blugnyldfyr6w" path="res://Sprites/Character/Player/Ranger/SprintAniRanger6.png" id="15_bh2m8"]
 [ext_resource type="Texture2D" uid="uid://buw3hiydtfw2l" path="res://Sprites/Character/Player/Ranger/WallSlideRanger.png" id="16_nn6sh"]
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_kajal"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_5rwqu")
+}],
+"loop": true,
+"name": &"Ranger_default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_yrovj")
+}],
+"loop": true,
+"name": &"Ranger_fall",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_al4y8")
+}],
+"loop": true,
+"name": &"Ranger_jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_k371j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_1nqgg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_pko4c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_vx1k8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_8qsgi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_bh2m8")
+}],
+"loop": true,
+"name": &"Ranger_sprint",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_nn6sh")
+}],
+"loop": true,
+"name": &"Ranger_wallslide",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_os6ud")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_448rt")
+}],
+"loop": true,
+"name": &"fall",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_sbpeg")
+}],
+"loop": true,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"new_animation",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_rdebn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_a503n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_28lui")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_jq70n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_1cdvy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_t1pcg")
+}],
+"loop": true,
+"name": &"sprint",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_4ds88")
+}],
+"loop": true,
+"name": &"wallslide",
+"speed": 5.0
+}]
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_o52c0"]
 atlas = ExtResource("7_fhqx4")
 region = Rect2(0, 0, 64, 64)
@@ -271,124 +389,6 @@ animations = [{
 "speed": 5.0
 }]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_kajal"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("7_5rwqu")
-}],
-"loop": true,
-"name": &"Ranger_default",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("8_yrovj")
-}],
-"loop": true,
-"name": &"Ranger_fall",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("9_al4y8")
-}],
-"loop": true,
-"name": &"Ranger_jump",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("10_k371j")
-}, {
-"duration": 1.0,
-"texture": ExtResource("11_1nqgg")
-}, {
-"duration": 1.0,
-"texture": ExtResource("12_pko4c")
-}, {
-"duration": 1.0,
-"texture": ExtResource("13_vx1k8")
-}, {
-"duration": 1.0,
-"texture": ExtResource("14_8qsgi")
-}, {
-"duration": 1.0,
-"texture": ExtResource("15_bh2m8")
-}],
-"loop": true,
-"name": &"Ranger_sprint",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("16_nn6sh")
-}],
-"loop": true,
-"name": &"Ranger_wallslide",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("6_os6ud")
-}],
-"loop": true,
-"name": &"default",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("7_448rt")
-}],
-"loop": true,
-"name": &"fall",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("7_sbpeg")
-}],
-"loop": true,
-"name": &"jump",
-"speed": 5.0
-}, {
-"frames": [],
-"loop": true,
-"name": &"new_animation",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("6_rdebn")
-}, {
-"duration": 1.0,
-"texture": ExtResource("7_a503n")
-}, {
-"duration": 1.0,
-"texture": ExtResource("8_28lui")
-}, {
-"duration": 1.0,
-"texture": ExtResource("9_jq70n")
-}, {
-"duration": 1.0,
-"texture": ExtResource("10_1cdvy")
-}, {
-"duration": 1.0,
-"texture": ExtResource("11_t1pcg")
-}],
-"loop": true,
-"name": &"sprint",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("13_4ds88")
-}],
-"loop": true,
-"name": &"wallslide",
-"speed": 5.0
-}]
-
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tbun6"]
 size = Vector2(8, 31)
 
@@ -430,16 +430,16 @@ hframes = 8
 vframes = 3
 frame = 1
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Sprites"]
-position = Vector2(0, 3)
-sprite_frames = SubResource("SpriteFrames_1sedd")
-animation = &"Ranger_default"
-
 [node name="AnimatedSprite2D1" type="AnimatedSprite2D" parent="Sprites"]
 visible = false
 position = Vector2(0, 3)
 sprite_frames = SubResource("SpriteFrames_kajal")
 animation = &"Ranger_sprint"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Sprites"]
+position = Vector2(0, 3)
+sprite_frames = SubResource("SpriteFrames_1sedd")
+animation = &"Ranger_default"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(0, 16.5)

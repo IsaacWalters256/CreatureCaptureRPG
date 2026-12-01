@@ -17,6 +17,7 @@ var npc_ref = null
 var dead_creature_refs = []
 @onready var md = get_node("MoveDictionary")
 @export var randos_battle = false
+@export var victory_xp = 1#TODO: add this!!!
 
 var rng = RandomNumberGenerator.new()
 
