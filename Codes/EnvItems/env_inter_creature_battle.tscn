@@ -1,7 +1,6 @@
-[gd_scene load_steps=4 format=3 uid="uid://3nex4j8dcy6g"]
+[gd_scene load_steps=3 format=3 uid="uid://3nex4j8dcy6g"]
 
 [ext_resource type="Script" uid="uid://bwkivjpngftr8" path="res://Codes/EnvItems/env_inter_creature_battle.gd" id="1_4hhij"]
-[ext_resource type="PackedScene" uid="uid://cm3p8oq3tmudk" path="res://Codes/MainCodes/move_dictionary.tscn" id="2_kljyd"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nab7k"]
 size = Vector2(160, 8)
@@ -48,8 +47,6 @@ position = Vector2(50, 13)
 
 [node name="BattlePoint10" type="Node2D" parent="BattlePoints"]
 position = Vector2(62, 14)
-
-[node name="MoveDictionary" parent="." instance=ExtResource("2_kljyd")]
 
 [node name="TurnTimer" type="Timer" parent="."]
 wait_time = 2.5

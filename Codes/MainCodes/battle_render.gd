@@ -1,23 +1,7 @@
 extends Node2D
 
 @onready var cd = get_node("CardDict").cd
-
-#var cp = {
-	#"opp": {
-		#"hand": [],
-		#"life": [],
-		#"discard": [],
-		#"deck": [],
-		#"board": [],
-	#},
-	#"plr": {
-		#"hand": [],
-		#"life": [],
-		#"discard": [],
-		#"deck": [],
-		#"board": [],
-	#}
-#}
+var opp
 
 var stage = "making_decks"
 
@@ -28,8 +12,10 @@ func _process(delta: float) -> void:
 
 func start(player_info,opp_info):
 	get_node("Opp/Character").add_child(opp_info.instantiate())
+	opp = get_node("Opp/Character").get_children()[0]
 	
 	create_deck(player_info[2],true,load("res://Codes/CardBackings/player_back.tscn"))
+	create_deck(opp.deck_info,false,opp.card_back)
 
 func create_deck(deck_array,is_player,backing):
 	var summon_spot = get_node("Opp/Deck")
@@ -37,6 +23,7 @@ func create_deck(deck_array,is_player,backing):
 		summon_spot = get_node("Player/Deck")
 	var deck_spawning_tween = get_tree().create_tween()
 	var x_delay = 1
+	deck_array.shuffle()
 	for c in deck_array:
 		deck_spawning_tween.tween_callback(self.create_card.bind(c,is_player,backing)).set_delay(x_delay)
 		if x_delay > 0.1:
@@ -48,9 +35,24 @@ func deck_finished():
 		stage = "making_deck"
 	elif stage == "making_deck":
 		stage = "drawing_life_cards"
+		
+		draw_starting_cards()
 
 func draw_starting_cards():
-	pass
+	var starting_card_tween = get_tree().create_tween()
+	for c in 7:#0-6
+		starting_card_tween.tween_callback()
+		
+		
+		get_node("Player/Deck").get_children()[0].flip_card(true,true)
+		get_node("Player/Deck").get_children()[0].flip_card(true,true)
+		move_card(get_node("Player/Deck").get_children()[0],get_node("Player/Hand"))
+		move_card(get_node("Opp/Deck").get_children()[0],get_node("Opp/Hand"))
+
+func move_card(card,to):#which card to draw (player hand ect
+	remove_child(card)
+	
+	to.add_child(card)
 
 func create_card(type,is_player,backing):
 	var new_card = load("res://Codes/MainCodes/card.tscn").instantiate()

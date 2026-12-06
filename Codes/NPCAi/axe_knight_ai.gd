@@ -1,5 +1,6 @@
 extends AnimatedSprite2D
 
+@onready var card_back = load("res://Codes/CardBackings/opp_back.tscn")
 var deck_info = ["SpiritOfSwindling","SpiritOfSwindling","SpiritOfSwindling","SpiritOfSwindling","SpiritOfSwindling","SpiritOfSwindling","SpiritOfSwindling","SpiritOfSwindling","SpiritOfSwindling","SpiritOfSwindling","SpiritOfSwindling","SpiritOfSwindling","SpiritOfSwindling","SpiritOfSwindling","SpiritOfSwindling","SpiritOfSwindling","SpiritOfSwindling","SpiritOfSwindling"]
 
 
