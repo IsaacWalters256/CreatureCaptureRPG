@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dv2g0k7l0jm87"
+path="res://.godot/imported/04. Peaceful Village.mp3-d4857a7f994c763b67e0c4c704fa4823.mp3str"
+
+[deps]
+
+source_file="res://Audio/Music/mp3/04. Peaceful Village.mp3"
+dest_files=["res://.godot/imported/04. Peaceful Village.mp3-d4857a7f994c763b67e0c4c704fa4823.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

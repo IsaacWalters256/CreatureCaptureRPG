@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b2acj1821i4bu"
+path="res://.godot/imported/07. Spirits Forest (loop).mp3-afbc0066be1c0a52ef50410b8e563ef4.mp3str"
+
+[deps]
+
+source_file="res://Audio/Music/mp3/07. Spirits Forest (loop).mp3"
+dest_files=["res://.godot/imported/07. Spirits Forest (loop).mp3-afbc0066be1c0a52ef50410b8e563ef4.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

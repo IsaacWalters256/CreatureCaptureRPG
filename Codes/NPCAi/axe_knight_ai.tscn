@@ -1,0 +1,53 @@
+[gd_scene load_steps=9 format=3 uid="uid://64obt632kqyx"]
+
+[ext_resource type="Texture2D" uid="uid://dx2rfyx5lh2mr" path="res://Sprites/GandalfHardcore/GeneralCharacters/GandalfHardcore characters pack 2/GandalfHardcore characters sheet 1.png" id="1_iec8c"]
+[ext_resource type="Script" uid="uid://dc7w805ev0t02" path="res://Codes/NPCAi/axe_knight_ai.gd" id="2_4dyax"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y7cub"]
+atlas = ExtResource("1_iec8c")
+region = Rect2(0, 384, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ycrxp"]
+atlas = ExtResource("1_iec8c")
+region = Rect2(64, 384, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d8u1k"]
+atlas = ExtResource("1_iec8c")
+region = Rect2(128, 384, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fgvmv"]
+atlas = ExtResource("1_iec8c")
+region = Rect2(192, 384, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fasqj"]
+atlas = ExtResource("1_iec8c")
+region = Rect2(256, 384, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4dyax"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y7cub")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ycrxp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d8u1k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fgvmv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fasqj")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="AxeKnightAI" type="AnimatedSprite2D"]
+position = Vector2(0, -32)
+sprite_frames = SubResource("SpriteFrames_4dyax")
+autoplay = "default"
+script = ExtResource("2_4dyax")

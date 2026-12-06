@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d4hxdg7eec2p3"
+path="res://.godot/imported/10. Dwarven Mine.mp3-d14b8f35c653ddf62ea2946a882594ca.mp3str"
+
+[deps]
+
+source_file="res://Audio/Music/mp3/10. Dwarven Mine.mp3"
+dest_files=["res://.godot/imported/10. Dwarven Mine.mp3-d14b8f35c653ddf62ea2946a882594ca.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

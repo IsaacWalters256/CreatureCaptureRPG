@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bu6pinjiuf73a"
+path="res://.godot/imported/16. Battle Theme III (loop).mp3-ffa5b13f27c854f0e801228e65f90d7d.mp3str"
+
+[deps]
+
+source_file="res://Audio/Music/mp3/16. Battle Theme III (loop).mp3"
+dest_files=["res://.godot/imported/16. Battle Theme III (loop).mp3-ffa5b13f27c854f0e801228e65f90d7d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

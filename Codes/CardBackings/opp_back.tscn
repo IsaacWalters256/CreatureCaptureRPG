@@ -1,0 +1,44 @@
+[gd_scene load_steps=7 format=3 uid="uid://boek5esjryjoo"]
+
+[ext_resource type="Texture2D" uid="uid://bibfti11rjd77" path="res://Sprites/Franuka/Background boxes/BGbox_01A.png" id="1_xbeyv"]
+[ext_resource type="Texture2D" uid="uid://blxxkcg8k5pmk" path="res://Sprites/Franuka/Background boxes/BGbox_01B.png" id="2_cf68s"]
+[ext_resource type="Texture2D" uid="uid://dbu2h4wph4p4g" path="res://Sprites/Franuka/Dividers/Divider_03.png" id="3_sh5e4"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ky8jq"]
+texture = ExtResource("1_xbeyv")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_uxlwr"]
+texture = ExtResource("2_cf68s")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_mv03x"]
+sources/0 = SubResource("TileSetAtlasSource_ky8jq")
+sources/1 = SubResource("TileSetAtlasSource_uxlwr")
+
+[node name="OppBack" type="Node2D"]
+
+[node name="Tile" type="TileMap" parent="."]
+tile_set = SubResource("TileSet_mv03x")
+format = 2
+layer_0/tile_data = PackedInt32Array(-1, 1, 0, -65536, 65537, 0, -65535, 65537, 0, -65534, 65537, 0, 65535, 1, 1, 131071, 1, 1, 196607, 1, 1, 262143, 1, 1, 196608, 65537, 1, 196609, 65537, 1, 196610, 65537, 1, 131074, 65537, 1, 65538, 65537, 1, 2, 65537, 1, 0, 65537, 1, 65536, 65537, 1, 131072, 65537, 1, 131073, 65537, 1, 65537, 65537, 1, 1, 65537, 1, -65533, 131073, 0, 3, 131073, 1, 65539, 131073, 1, 131075, 131073, 1, 196611, 131073, 1, 327679, 1, 2, 262147, 131073, 2, 262144, 65537, 2, 262145, 65537, 2, 262146, 65537, 2)
+
+[node name="Div" type="Sprite2D" parent="."]
+position = Vector2(24, 36)
+texture = ExtResource("3_sh5e4")

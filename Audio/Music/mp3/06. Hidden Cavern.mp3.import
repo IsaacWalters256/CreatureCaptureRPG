@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://biij7di0lwfo5"
+path="res://.godot/imported/06. Hidden Cavern.mp3-68dcdf1eb01dd8c60b96d1af2037ec3a.mp3str"
+
+[deps]
+
+source_file="res://Audio/Music/mp3/06. Hidden Cavern.mp3"
+dest_files=["res://.godot/imported/06. Hidden Cavern.mp3-68dcdf1eb01dd8c60b96d1af2037ec3a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

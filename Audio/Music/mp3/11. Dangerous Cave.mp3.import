@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b4csk2vgnvst5"
+path="res://.godot/imported/11. Dangerous Cave.mp3-ea5adb0ad717fe59668feb4f489c9e30.mp3str"
+
+[deps]
+
+source_file="res://Audio/Music/mp3/11. Dangerous Cave.mp3"
+dest_files=["res://.godot/imported/11. Dangerous Cave.mp3-ea5adb0ad717fe59668feb4f489c9e30.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bsf8lc5iwwmwm"
+path="res://.godot/imported/14. Traveling the Sky.mp3-d2aac855332e2e1ab82608daba1cac14.mp3str"
+
+[deps]
+
+source_file="res://Audio/Music/mp3/14. Traveling the Sky.mp3"
+dest_files=["res://.godot/imported/14. Traveling the Sky.mp3-d2aac855332e2e1ab82608daba1cac14.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

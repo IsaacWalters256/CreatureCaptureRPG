@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://q0umj68mleuk"]
+
+[ext_resource type="Script" uid="uid://b78vn8pc3cpfb" path="res://Codes/MainCodes/card_dict.gd" id="1_8cs8t"]
+
+[node name="CardDict" type="Node"]
+script = ExtResource("1_8cs8t")

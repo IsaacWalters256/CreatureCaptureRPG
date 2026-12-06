@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cxn3wg5qslpat"
+path="res://.godot/imported/21. Malicious Scheme.mp3-020f390592eeebfbce02767d3a536fe0.mp3str"
+
+[deps]
+
+source_file="res://Audio/Music/mp3/21. Malicious Scheme.mp3"
+dest_files=["res://.godot/imported/21. Malicious Scheme.mp3-020f390592eeebfbce02767d3a536fe0.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

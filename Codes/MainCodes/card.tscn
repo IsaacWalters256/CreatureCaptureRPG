@@ -1,0 +1,139 @@
+[gd_scene load_steps=10 format=3 uid="uid://cvuhawjc5fmyp"]
+
+[ext_resource type="Script" uid="uid://bxfxyvcf76lhp" path="res://Codes/MainCodes/card.gd" id="1_bre64"]
+[ext_resource type="FontFile" uid="uid://d4ck5rngcth87" path="res://Sprites/Franuka/Fonts/FantasyRPGtitleOutline (size 20).ttf" id="1_ky8jq"]
+[ext_resource type="Texture2D" uid="uid://dceg3c1l65rgf" path="res://Sprites/Fantasy RPG icon pack (by Franuka)/Spells (16x16).png" id="3_i15hx"]
+[ext_resource type="FontFile" uid="uid://cwf87upm5smwu" path="res://Sprites/Franuka/Fonts/FantasyRPGtext (size 12).ttf" id="4_dg3ff"]
+[ext_resource type="Texture2D" uid="uid://mpnqsq0ftv7o" path="res://Sprites/MiniMonsters/ElementalMonsters.png" id="5_bj3wd"]
+[ext_resource type="FontFile" uid="uid://fivn0sjhcsl5" path="res://Sprites/Franuka/Fonts/FantasyRPGtitle (size 17).ttf" id="6_enjsn"]
+[ext_resource type="Texture2D" uid="uid://cdd8hoe0nohho" path="res://Sprites/Franuka/Cursors/Tick01_Down.png" id="8_fdk5r"]
+[ext_resource type="Texture2D" uid="uid://dtk5bsdsg1ek8" path="res://Sprites/Franuka/Cursors/Tick02_Down.png" id="9_ky8jq"]
+[ext_resource type="Texture2D" uid="uid://c2x688tchulc1" path="res://Sprites/Franuka/Cursors/Tick03_Down.png" id="10_mv03x"]
+
+[node name="Card" type="Node2D"]
+script = ExtResource("1_bre64")
+
+[node name="PowerOutline" type="Label" parent="."]
+offset_left = -28.0
+offset_top = -29.0
+offset_right = 29.0
+offset_bottom = -14.0
+theme_override_fonts/font = ExtResource("1_ky8jq")
+theme_override_font_sizes/font_size = 20
+text = "21"
+horizontal_alignment = 1
+
+[node name="FadeAway" type="Node2D" parent="."]
+position = Vector2(-24, -75)
+
+[node name="Backing" type="Node2D" parent="FadeAway"]
+
+[node name="Border" type="Sprite2D" parent="FadeAway"]
+position = Vector2(24, 67)
+texture = ExtResource("3_i15hx")
+hframes = 11
+vframes = 20
+frame = 32
+
+[node name="Name" type="Label" parent="FadeAway"]
+offset_left = -5.0
+offset_top = 37.0
+offset_right = 53.0
+offset_bottom = 51.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_constants/line_spacing = -4
+theme_override_fonts/font = ExtResource("4_dg3ff")
+theme_override_font_sizes/font_size = 12
+text = "SPIRIT OF
+SWINDLING"
+horizontal_alignment = 1
+
+[node name="Cost" type="Node2D" parent="FadeAway"]
+
+[node name="Cost1" type="Sprite2D" parent="FadeAway/Cost"]
+position = Vector2(42, 65)
+texture = ExtResource("10_mv03x")
+
+[node name="Cost2" type="Sprite2D" parent="FadeAway/Cost"]
+position = Vector2(35, 65)
+texture = ExtResource("9_ky8jq")
+
+[node name="Cost3" type="Sprite2D" parent="FadeAway/Cost"]
+position = Vector2(43, 59)
+texture = ExtResource("8_fdk5r")
+
+[node name="Cost4" type="Sprite2D" parent="FadeAway/Cost"]
+position = Vector2(36, 59)
+texture = ExtResource("8_fdk5r")
+
+[node name="Cost5" type="Sprite2D" parent="FadeAway/Cost"]
+position = Vector2(44, 53)
+texture = ExtResource("8_fdk5r")
+
+[node name="Cost6" type="Sprite2D" parent="FadeAway/Cost"]
+position = Vector2(37, 53)
+texture = ExtResource("8_fdk5r")
+
+[node name="Cost7" type="Sprite2D" parent="FadeAway/Cost"]
+position = Vector2(45, 47)
+texture = ExtResource("8_fdk5r")
+
+[node name="Gives" type="Node2D" parent="FadeAway"]
+
+[node name="Cost1" type="Sprite2D" parent="FadeAway/Gives"]
+position = Vector2(5, 65)
+texture = ExtResource("10_mv03x")
+
+[node name="Cost2" type="Sprite2D" parent="FadeAway/Gives"]
+position = Vector2(12, 65)
+texture = ExtResource("9_ky8jq")
+
+[node name="Cost3" type="Sprite2D" parent="FadeAway/Gives"]
+position = Vector2(4, 59)
+texture = ExtResource("8_fdk5r")
+
+[node name="Cost4" type="Sprite2D" parent="FadeAway/Gives"]
+position = Vector2(11, 59)
+texture = ExtResource("8_fdk5r")
+
+[node name="Cost5" type="Sprite2D" parent="FadeAway/Gives"]
+position = Vector2(3, 53)
+texture = ExtResource("8_fdk5r")
+
+[node name="Cost6" type="Sprite2D" parent="FadeAway/Gives"]
+position = Vector2(10, 53)
+texture = ExtResource("8_fdk5r")
+
+[node name="Cost7" type="Sprite2D" parent="FadeAway/Gives"]
+position = Vector2(2, 47)
+texture = ExtResource("8_fdk5r")
+
+[node name="Text" type="Label" parent="FadeAway"]
+offset_left = -3.0
+offset_right = 51.0
+offset_bottom = 36.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_constants/line_spacing = -4
+theme_override_fonts/font = ExtResource("4_dg3ff")
+theme_override_font_sizes/font_size = 12
+text = "When this spirit enters, do this action and so a nd for th and destroy that spirit"
+autowrap_mode = 2
+clip_text = true
+
+[node name="Power" type="Label" parent="."]
+offset_left = -10.0
+offset_top = -28.0
+offset_right = 10.0
+offset_bottom = -15.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_enjsn")
+theme_override_font_sizes/font_size = 17
+text = "21"
+horizontal_alignment = 1
+
+[node name="MonsterSprite" type="Sprite2D" parent="."]
+position = Vector2(0, -8)
+texture = ExtResource("5_bj3wd")
+hframes = 21
+vframes = 21
+frame = 222

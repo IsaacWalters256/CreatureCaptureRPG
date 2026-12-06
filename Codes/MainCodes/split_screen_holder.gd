@@ -4,7 +4,7 @@ var split_cons = []
 var puis = []
 
 func _ready():
-	pass_player_info([["keyboard"]])#,"controller0"
+	pass_player_info([["press_unpress"]])#,"controller0"
 
 
 func pass_player_info(info):
@@ -24,7 +24,7 @@ func pass_player_info(info):
 		else:
 			split_con_inst.get_node("SubViewport").world_2d = split_cons[0].get_node("SubViewport").find_world_2d()
 	
-	split_cons[0].get_node("SubViewport/CurrentGame").pass_player_info(info, self)
+	split_cons[0].get_node("SubViewport/CurrentGame").pass_player_info(info, self,puis)
 	
 	for c in split_cons.size():
 		split_cons[c].pc_ref = split_cons[0].get_node("SubViewport/CurrentGame").player_characters[c]

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c2lobre6fm1qa"
+path="res://.godot/imported/26. Demon King Castle (full).mp3-8b8e88f6031df26ad20fad2b1e012b1f.mp3str"
+
+[deps]
+
+source_file="res://Audio/Music/mp3/26. Demon King Castle (full).mp3"
+dest_files=["res://.godot/imported/26. Demon King Castle (full).mp3-8b8e88f6031df26ad20fad2b1e012b1f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

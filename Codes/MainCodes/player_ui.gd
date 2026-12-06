@@ -1,5 +1,6 @@
 extends Node2D
 
+var control_scheme = "press_unpress"#click_and_drag
 var player_number = 0
 var linked_player = null
 var linked_camera = null

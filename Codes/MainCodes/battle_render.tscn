@@ -1,0 +1,84 @@
+[gd_scene load_steps=9 format=3 uid="uid://cddkf4m8wdqjj"]
+
+[ext_resource type="Script" uid="uid://dlsqp12iso06g" path="res://Codes/MainCodes/battle_render.gd" id="1_lbg18"]
+[ext_resource type="PackedScene" uid="uid://cvuhawjc5fmyp" path="res://Codes/MainCodes/card.tscn" id="2_g2v2t"]
+[ext_resource type="Texture2D" uid="uid://cb7lck25ib6of" path="res://Sprites/GandalfHardcore/Misc/GandalfHardcore Hp bar/Hp bar.png" id="3_5snje"]
+[ext_resource type="Texture2D" uid="uid://d3tl4yfqidhl1" path="res://Sprites/GandalfHardcore/Misc/GandalfHardcore Hp bar/red bar.png" id="4_oyvgy"]
+[ext_resource type="Texture2D" uid="uid://c3yb2jr1tdq7l" path="res://Sprites/GandalfHardcore/Misc/GandalfHardcore Hp bar/yellow bar.png" id="5_c4nqa"]
+[ext_resource type="Texture2D" uid="uid://6xxlaaqw7syy" path="res://Sprites/GandalfHardcore/Misc/GandalfHardcore Hp bar/Blue bar.png" id="6_peqcu"]
+[ext_resource type="PackedScene" uid="uid://q0umj68mleuk" path="res://Codes/MainCodes/card_dict.tscn" id="8_4ifpv"]
+[ext_resource type="Texture2D" uid="uid://bqqexi3beur88" path="res://Sprites/2DMedievalUI/Boss Health Bar Sprites.png" id="9_kbtn3"]
+
+[node name="BattleRender" type="Node2D"]
+script = ExtResource("1_lbg18")
+
+[node name="Player" type="Node2D" parent="."]
+
+[node name="Deck" type="Node2D" parent="Player"]
+position = Vector2(40, 88)
+
+[node name="Discard" type="Node2D" parent="Player"]
+position = Vector2(40, 112)
+
+[node name="Life" type="Node2D" parent="Player"]
+position = Vector2(112, 112)
+
+[node name="Hand" type="Node2D" parent="Player"]
+position = Vector2(112, 88)
+
+[node name="Orb" type="Node2D" parent="Player"]
+
+[node name="NewCard" type="Node2D" parent="Player"]
+position = Vector2(-128, 0)
+
+[node name="Opp" type="Node2D" parent="."]
+
+[node name="Hand" type="Node2D" parent="Opp"]
+position = Vector2(464, 288)
+
+[node name="Life" type="Node2D" parent="Opp"]
+position = Vector2(464, 312)
+
+[node name="Discard" type="Node2D" parent="Opp"]
+position = Vector2(536, 312)
+
+[node name="Deck" type="Node2D" parent="Opp"]
+position = Vector2(536, 288)
+
+[node name="Orb" type="Node2D" parent="Opp"]
+position = Vector2(528, 264)
+
+[node name="Character" type="Node2D" parent="Opp"]
+position = Vector2(400, 208)
+
+[node name="NewCard" type="Node2D" parent="Opp"]
+position = Vector2(128, 0)
+
+[node name="RedBar" type="Sprite2D" parent="."]
+position = Vector2(-152, 88)
+texture = ExtResource("4_oyvgy")
+centered = false
+
+[node name="ThisForMapTimer" type="Sprite2D" parent="."]
+position = Vector2(-144, 136)
+texture = ExtResource("3_5snje")
+centered = false
+
+[node name="YellowBar" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(56, 143)
+texture = ExtResource("5_c4nqa")
+
+[node name="BlueBar" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(63, 150)
+texture = ExtResource("6_peqcu")
+
+[node name="BossHealthBarSprites" type="Sprite2D" parent="."]
+position = Vector2(240, 144)
+texture = ExtResource("9_kbtn3")
+
+[node name="Card5" parent="." instance=ExtResource("2_g2v2t")]
+position = Vector2(232, 208)
+
+[node name="CardDict" parent="." instance=ExtResource("8_4ifpv")]

@@ -3,7 +3,7 @@ extends Node
 
 func _physics_process(delta):
 	#if get_parent().mode != "none":
-	if get_parent().linked_player.get_parent().control_scheme == "keyboard":
+	if get_parent().control_scheme == "press_unpress":
 		
 		if Input.is_action_just_pressed("keyboard_inter_a"):
 			get_parent().ui_button_pressed("A")
@@ -30,7 +30,7 @@ func _physics_process(delta):
 			get_parent().ui_button_pressed("Select")
 	
 	
-	elif get_parent().linked_player.get_parent().control_scheme == "controller0":
+	elif get_parent().control_scheme == "controller0":
 		if Input.is_action_just_pressed("controller0_inter_a"):
 			get_parent().ui_button_pressed("A")
 		elif Input.is_action_just_pressed("controller0_inter_b"):
